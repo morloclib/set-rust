@@ -1,0 +1,4 @@
+module test-set-rust (test)
+
+import set.test (test)
+import set-rust
