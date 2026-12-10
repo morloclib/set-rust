@@ -1,4 +1,4 @@
-module test-set-rust (test)
+module set-rust.test (test)
 
 import set.test (test)
 import set-rust
